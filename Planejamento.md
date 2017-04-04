@@ -9,7 +9,7 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 - [ ] [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3)
 - [ ] [#4 Suporte a análise de código Python](../issues/4)
 - [ ] [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5)
-- [ ] [#6 Implementar métrica WMC](../issues/6)
+- [X] [#6 Implementar métrica WMC](../issues/6)
 - [ ] [#7 Criar Analizo REST API](../issues/7)
 - [ ] [#8 Criar DSM Interativa](../issues/8)
 - [ ] [#9 Empacotar para Distribuição](../issues/9)
