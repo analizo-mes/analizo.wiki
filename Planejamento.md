@@ -21,3 +21,4 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | [#6 Implementar métrica WMC](../issues/6) | Cancelada | Essa issue foi fechada pois a métrica já havia sido implementada no Core | Jonathan e Bruno |
 | [#2 Remover CLANG do Analizo](../issues/2) | Andamento | | Luan e João Paulo | 
 | [#1 Investigar e documentar métricas não documentadas](../issues/1) | Andamento | | Igor e Izabela |
+| [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Andamento | issue adicionada à sprint após cancelamento da [#6 Implementar métrica WMC](../issues/6) | Jonathan e Bruno |
