@@ -18,14 +18,16 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 
 - [ ] [#74 Output to JSon](https://github.com/analizo/analizo/issues/74)
 - [ ] [#72 CSV report from metrics batch](https://github.com/analizo/analizo/issues/72)
+- [ ] [#91 Wrong cyclomatic complexity return when C code has a ternary conditional operator](https://github.com/analizo/analizo/issues/91)
+- [ ] [#71 Unable to run a single acceptance test on t/features/metrics](https://github.com/analizo/analizo/issues/71)
 
 ## Sprint 1
 
 | Issue | Status | Comentário | Dupla |
 | ----- | ------ | ---------- | ----- |
 | [#6 Implementar métrica WMC](../issues/6) | Cancelada | Essa issue foi fechada pois a métrica já havia sido implementada no Core | Jonathan e Bruno |
-| [#2 Remover CLANG do Analizo](../issues/2) | Aguardando MR no Upstream | Foi parcialmente anexada em um primeiro momento removendo as métricas e os testes referentes ao CLANG. Um segundo merge foi submetido com as remoção das demais referências ao CLANG. | Luan e João Paulo | 
-| [#1 Investigar e documentar métricas não documentadas](../issues/1) | Aguardando MR na branch devel | | Igor e Izabela |
+| [#2 Remover CLANG do Analizo](../issues/2) | Entrou no Upstream | Foi parcialmente anexada em um primeiro momento removendo as métricas e os testes referentes ao CLANG. Um segundo merge foi submetido com as remoção das demais referências ao CLANG. | Luan e João Paulo | 
+| [#1 Investigar e documentar métricas não documentadas](../issues/1) | Aguardando MR no Upstream | | Igor e Izabela |
 | [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Andamento | issue adicionada à sprint após cancelamento da [#6 Implementar métrica WMC](../issues/6). Houve uma profunda análise da pilha de mais de 200 commits contidas no Doxygen 1.8.12 que não estão na Master do Doxyparse com o objetivo de identificar as mudanças que provocaram as falhas no add-on Doxyparse. Após diversas tentativas de correção sem sucesso, optamos por testar o DoxyApp, add-on modelo do Doxygen, e percebemos que também provoca as mesmas falhas de configuração. Com isso, optamos por iniciar o rebase de mais de 300 commits adicionais contidos no Doxygen 1.8.13, de forma a verificar se o DoxyApp funciona nesta nova versão. O resultado foi insatisfatório. | Jonathan e Bruno |
 
 ## Sprint 2
@@ -33,5 +35,6 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | Issue | Status | Comentário | Dupla |
 | ----- | ------ | ---------- | ----- |
 | [#74 Output to JSon](https://github.com/analizo/analizo/issues/74) | Planejamento | | João Paulo e Bruno |
-| [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5) | Aguardando finalização de [#1](../issues/1) | | Luan e Izabela |
-| [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Investigação | | Jonathan e Igor | 
+| [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5) | Andamento | Alguns problemas relacionados aos testes foram encontrados, assim como algumas limitações do analizo para lidar com diferentes cenários nos testes de aceitação. A issue [#71](https://github.com/analizo/analizo/issues/71) do upstream foi adicionada no decorrer da sprint por motivo de impacto direto no desenvolvimento de novos testes. Há também uma dificuldade de prosseguimento no desenvolvimento dessa issue pelo fato de estarmos testando a coerência da documentação de cada métrica, porém, a documentação adicionada na sprint passada ainda não foi revisada pelo upstream e pode sofrer diversas alterações, gerando retrabalho.| Luan e Izabela |
+| [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Investigação | | Jonathan e Igor |
+| [#71 Unable to run a single acceptance test on t/features/metrics](https://github.com/analizo/analizo/issues/71) | Aguardando MR no Upstream | | Luan e Izabela |
