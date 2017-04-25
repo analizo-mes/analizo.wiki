@@ -6,7 +6,7 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 
 - [X] [#1 Investigar e documentar métricas não documentadas](../issues/1)
 - [X] [#2 Remover CLANG do Analizo](../issues/2)
-- [ ] [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3)
+- [X] [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3)
 - [ ] [#4 Suporte a análise de código Python](../issues/4)
 - [ ] [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5)
 - [X] [#6 Implementar métrica WMC](../issues/6)
@@ -36,5 +36,5 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | ----- | ------ | ---------- | ----- |
 | [#74 Output to JSon](https://github.com/analizo/analizo/issues/74) | Andamento | Cada Tool/Command do analizo possui o seu padrão de implementação de saída. O termo _output_ atualmente é utilizado para determinar o nome do arquivo de saída (ou STDOUT como default), portanto foi escolhido o termo _format_ para a definição do formato de saída. Para o comando _metrics_, foi implementado a possibilidade de escolha do formato de saída, com as possibilidade de JSON ou YAML, tendo YAML como default, porém alguns testes já existentes passaram a "quebrar" após alterações, e falta ainda testes para a nova implementação realizada. A implementação do comando _format_ para o _metrics_ foi realizada já pensando numa possível padronização de implementação de saída para todos o analizo como um todo. | João Paulo e Bruno |
 | [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5) | Andamento | Alguns problemas relacionados aos testes foram encontrados, assim como algumas limitações do analizo para lidar com diferentes cenários nos testes de aceitação. A issue [#71](https://github.com/analizo/analizo/issues/71) do upstream foi adicionada no decorrer da sprint por motivo de impacto direto no desenvolvimento de novos testes. Há também uma dificuldade de prosseguimento no desenvolvimento dessa issue pelo fato de estarmos testando a coerência da documentação de cada métrica, porém, a documentação adicionada na sprint passada ainda não foi revisada pelo upstream e pode sofrer diversas alterações, gerando retrabalho.| Luan e Izabela |
-| [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Investigação | | Jonathan e Igor |
+| [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Entrou no Upstream | | Jonathan e Igor |
 | [#71 Unable to run a single acceptance test on t/features/metrics](https://github.com/analizo/analizo/issues/71) | Aguardando MR no Upstream | | Luan e Izabela |
