@@ -26,7 +26,7 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | Issue | Status | Comentário | Dupla |
 | ----- | ------ | ---------- | ----- |
 | [#6 Implementar métrica WMC](../issues/6) | Cancelada | Essa issue foi fechada pois a métrica já havia sido implementada no Core | Jonathan e Bruno |
-| [#2 Remover CLANG do Analizo](../issues/2) | Entrou no Upstream | Foi parcialmente anexada em um primeiro momento removendo as métricas e os testes referentes ao CLANG. Um segundo merge foi submetido com as remoção das demais referências ao CLANG. | Luan e João Paulo | 
+| [#2 Remover CLANG do Analizo](../issues/2) | Entrou no Upstream | Foi parcialmente anexada em um primeiro momento removendo as métricas e os testes referentes ao CLANG. Um segundo merge foi submetido com as remoção das demais referências ao CLANG. | Luan e João Paulo |
 | [#1 Investigar e documentar métricas não documentadas](../issues/1) | Entrou no Upstream | | Igor e Izabela |
 | [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Entrou no Upstream | issue adicionada à sprint após cancelamento da [#6 Implementar métrica WMC](../issues/6). Houve uma profunda análise da pilha de mais de 200 commits contidas no Doxygen 1.8.12 que não estão na Master do Doxyparse com o objetivo de identificar as mudanças que provocaram as falhas no add-on Doxyparse. Após diversas tentativas de correção sem sucesso, optamos por testar o DoxyApp, add-on modelo do Doxygen, e percebemos que também provoca as mesmas falhas de configuração. Com isso, optamos por iniciar o rebase de mais de 300 commits adicionais contidos no Doxygen 1.8.13, de forma a verificar se o DoxyApp funciona nesta nova versão. O resultado foi insatisfatório. | Jonathan e Bruno |
 
@@ -39,3 +39,12 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3) | Entrou no Upstream | Após o rebase, os caracteres especiais recebidos pelo doxyparse estavam sendo trocados por strings no formato "_X" em que X é um número inteiro, isso acabava quebrando alguns testes. Para resolver o problema, foi criada uma nova flag,  responsável por habilitar ou desabilitar essa modificação. Se a flag estiver setada como TRUE, os caracteres são trocados, caso contrário, eles permanecem os mesmos. | Jonathan e Igor |
 | [#71 Unable to run a single acceptance test on t/features/metrics](https://github.com/analizo/analizo/issues/71) | Aguardando MR no Upstream | | Luan e Izabela |
 | [#91 Wrong cyclomatic complexity return when C code has a ternary conditional operator](https://github.com/analizo/analizo/issues/91) | Aguardando MR no upstream | Foi realizado um trabalho de investigação e testes foram criados para auxiliar no debug do problema. Esse merge não corrige o problema mas confere uma série de pistas para uma busca mais eficiênte pela solução ou realmente a verificação de uma limitação do Analizo | Luan e Izabela |
+
+## Sprint 3
+
+| Issue | Status | Comentário | Dupla |
+| ----- | ------ | ---------- | ----- |
+| [#14 Corrigir erros em development-setup.sh](https://github.com/analizo-mes/analizo/issues/14) | Anexada na branch `issue_15...` | Tal correção foi feita como pré-requisito para a construção do docker (e da integração contínua) | Jonathan e Luan |
+| [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Aguardando MR no Upstream | Foi desenvolvido um `Dockerfile` com o `Debian Stretch` que constrói um contêiner com o ambiente de desenvolvimento do Analizo | Jonathan e Luan |
+| [#17 Configurar Ferramenta de Integração Contínua](https://github.com/analizo-mes/analizo/issues/17) | Andamento | desc | Igor e Izabela |
+| [#18 Gerar Output Json em Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | desc | Bruno e João Paulo |
