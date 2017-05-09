@@ -21,7 +21,7 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 - [ ] [#74 Output to JSon](https://github.com/analizo/analizo/issues/74)
 - [ ] [#72 CSV report from metrics batch](https://github.com/analizo/analizo/issues/72)
 - [ ] [#91 Wrong cyclomatic complexity return when C code has a ternary conditional operator](https://github.com/analizo/analizo/issues/91)
-- [ ] [#71 Unable to run a single acceptance test on t/features/metrics](https://github.com/analizo/analizo/issues/71)
+- [x] [#71 Unable to run a single acceptance test on t/features/metrics](https://github.com/analizo/analizo/issues/71)
 
 ## Sprint 1
 
