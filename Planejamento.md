@@ -10,9 +10,11 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 - [ ] [#4 Suporte a análise de código Python](../issues/4)
 - [ ] [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5)
 - [X] [#6 Implementar métrica WMC](../issues/6)
-- [ ] [#7 Criar Analizo REST API](../issues/7)
-- [ ] [#8 Criar DSM Interativa](../issues/8)
 - [ ] [#9 Empacotar para Distribuição](../issues/9)
+- [x] [#14 Corrigir erros em development-setup.sh](../issues/14)
+- [ ] [#15 Gerar docker para o projeto](../issues/15)
+- [ ] [#17 Implementar Integração Contínua](../issues/17)
+- [ ] [#18 Gerar Output Json em Batch](../issues/18)
 
 #### Issues do upstream
 
@@ -46,5 +48,5 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | ----- | ------ | ---------- | ----- |
 | [#14 Corrigir erros em development-setup.sh](https://github.com/analizo-mes/analizo/issues/14) | Anexada na branch `issue_15...` | Tal correção foi feita como pré-requisito para a construção do docker (e da integração contínua) | Jonathan e Luan |
 | [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Aguardando MR no Upstream | Foi desenvolvido um `Dockerfile` com o `Debian Stretch` que constrói um contêiner com o ambiente de desenvolvimento do Analizo | Jonathan e Luan |
-| [#17 Configurar Ferramenta de Integração Contínua](https://github.com/analizo-mes/analizo/issues/17) | Andamento | desc | Igor e Izabela |
+| [#17 Implementar Integração Contínua](https://github.com/analizo-mes/analizo/issues/17) | Andamento | desc | Igor e Izabela |
 | [#18 Gerar Output Json em Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | desc | Bruno e João Paulo |
