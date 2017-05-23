@@ -50,3 +50,11 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Aguardando MR no Upstream | Foi desenvolvido um `Dockerfile` com o `Debian Stretch` que constrói um contêiner com o ambiente de desenvolvimento do Analizo | Jonathan e Luan |
 | [#17 Implementar Integração Contínua](https://github.com/analizo-mes/analizo/issues/17) | Andamento | A integração contínua foi implementada através do Travis CI e com a utilização do Docker criado na issue [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Igor e Izabela |
 | [#18 Gerar Output Json em Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Foi investigado uma maneira de implementar a saída em JSON para o comando batch do Analizo | Bruno e João Paulo |
+
+## Sprint 4
+
+| Issue | Status | Comentário | Dupla |
+| ----- | ------ | ---------- | ----- |
+| [#4 Suporte a análise de código python](https://github.com/analizo-mes/analizo/issues/4) | Andamento | Dado que o Doxygen passou a analisar python e que o Analizo utiliza o Doxygen, em teoria o Analizo deveria então também fazer a análise de código python, dessa forma, foram criados testes pra certificar que esta funcionalidade estava correta, entretanto, percebeu-se que a análise do Doxygen é limitada | Jonathan e Izabela |
+| [Analisar código perl](https://github.com/analizo-mes/analizo/issues/17) | Andamento | A análise de código Perl no Analizo exige a utilização de uma nova ferramenta extratora, dessa forma, foram estudadas as ferramentas PIP, P5-Clang e BxRef (implementada em disciplinas anteriores) | Igor, Izabela e Luan |
+| [#18 Gerar Output Json em Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | dsc | Bruno e João Paulo |
