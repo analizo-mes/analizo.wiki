@@ -61,5 +61,6 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 
 ## Sprint 5
 
-| Issue | Status | Comentário | Dupla |
+| Issue | Status | Comentário | Desenvolvedor |
 | ----- | ------ | ---------- | ----- |
+| [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Realizando refatorações e aplicando técnicas de clean code | João Paulo |
