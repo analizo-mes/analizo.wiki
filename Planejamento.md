@@ -8,12 +8,12 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 - [X] [#2 Remover CLANG do Analizo](../issues/2)
 - [X] [#3 Rebase do doxyparse com o upstream do doxygen](../issues/3)
 - [ ] [#4 Suporte a análise de código Python](../issues/4)
-- [ ] [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5)
+- [X] [#5 Construção de testes para validar a coerência da documentação das métricas](../issues/5)
 - [X] [#6 Implementar métrica WMC](../issues/6)
 - [ ] [#9 Empacotar para Distribuição](../issues/9)
 - [x] [#14 Corrigir erros em development-setup.sh](../issues/14)
-- [ ] [#15 Gerar docker para o projeto](../issues/15)
-- [ ] [#17 Implementar Integração Contínua](../issues/17)
+- [X] [#15 Gerar docker para o projeto](../issues/15)
+- [X] [#17 Implementar Integração Contínua](../issues/17)
 - [ ] [#18 Gerar Output Json em Batch](../issues/18)
 
 #### Issues do upstream
@@ -56,5 +56,10 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | Issue | Status | Comentário | Dupla |
 | ----- | ------ | ---------- | ----- |
 | [#4 Suporte a análise de código python](https://github.com/analizo-mes/analizo/issues/4) | Andamento | Dado que o Doxygen passou a analisar python e que o Analizo utiliza o Doxygen, em teoria o Analizo deveria então também fazer a análise de código python, dessa forma, foram criados testes pra certificar que esta funcionalidade estava correta, entretanto, percebeu-se que a análise do Doxygen é limitada | Jonathan e Izabela |
-| [#42 Analisar código perl](https://github.com/analizo/analizo/issues/42) | Andamento | A análise de código Perl no Analizo exige a utilização de uma nova ferramenta extratora, dessa forma, foram estudadas as ferramentas PIP, P5-Clang e BxRef (implementada em disciplinas anteriores) | Igor, Izabela e Luan |
-| [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Após a investigação sobre como gerar JSON no analizo chegamos a um modelo de implementação. Definimos um modelo de seleção de formato de saída e a partir desse modelo foi possível expandir o que já havia sido feito para o metrics para o metrics-batch. O João Paulo definiu e escreveu o código que gerou o formato de saída JSON para o metrics-batch geral e com isso foi possível que o Bruno implementasse as validações para o arquivo gerado e também a implementação dos detalhes dos arquivos em JSON. A issue ainda não foi fechada pois ainda precisamos de validações que o encode em json funciona tanto com metrics-batch paralelo quanto o sequencial. | Bruno e João Paulo |
+| [#42 Analisar código perl](https://github.com/analizo/analizo/issues/42) | Congelada para desenvolvimento de sprint clean code | A análise de código Perl no Analizo exige a utilização de uma nova ferramenta extratora, dessa forma, foram estudadas as ferramentas PIP, P5-Clang e BxRef (implementada em disciplinas anteriores) | Igor, Izabela e Luan |
+| [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Refatorações finais | Após a investigação sobre como gerar JSON no analizo chegamos a um modelo de implementação. Definimos um modelo de seleção de formato de saída e a partir desse modelo foi possível expandir o que já havia sido feito para o metrics para o metrics-batch. O João Paulo definiu e escreveu o código que gerou o formato de saída JSON para o metrics-batch geral e com isso foi possível que o Bruno implementasse as validações para o arquivo gerado e também a implementação dos detalhes dos arquivos em JSON. A issue ainda não foi fechada pois ainda precisamos de validações que o encode em json funciona tanto com metrics-batch paralelo quanto o sequencial. | Bruno e João Paulo |
+
+## Sprint 5
+
+| Issue | Status | Comentário | Dupla |
+| ----- | ------ | ---------- | ----- |
