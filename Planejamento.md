@@ -15,6 +15,8 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 - [X] [#15 Gerar docker para o projeto](../issues/15)
 - [X] [#17 Implementar Integração Contínua](../issues/17)
 - [ ] [#18 Gerar Output Json em Batch](../issues/18)
+- [ ] [#19 Clean Code @ Analizo](../issues/19)
+- [ ] [#20 Clean Code @ Doxyparse](../issues/20)
 
 #### Issues do upstream
 
@@ -64,3 +66,5 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | Issue | Status | Comentário | Desenvolvedor |
 | ----- | ------ | ---------- | ----- |
 | [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Realizando refatorações e aplicando técnicas de clean code | João Paulo |
+| [#19 Clean Code @ Analizo](../issues/19) | Andamento | | Luan, Izabela Cristina |
+| [#20 Clean Code @ Doxyparse](../issues/20) | Andamento | | Jonathan |
