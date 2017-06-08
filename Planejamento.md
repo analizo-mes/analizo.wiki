@@ -65,6 +65,6 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 
 | Issue | Status | Comentário | Desenvolvedor |
 | ----- | ------ | ---------- | ----- |
-| [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Realizando refatorações e aplicando técnicas de clean code | João Paulo |
-| [#19 Clean Code @ Analizo](../issues/19) | Andamento | | Luan, Izabela Cristina |
+| [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Realizando refatorações e aplicando técnicas de clean code | João Paulo e Bruno |
+| [#19 Clean Code @ Analizo](../issues/19) | Andamento | | Luan, Izabela Cristina, Bruno |
 | [#20 Clean Code @ Doxyparse](../issues/20) | Andamento | | Jonathan |
