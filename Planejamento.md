@@ -50,7 +50,7 @@ O processo de gestão das tarefas a serem realizadas estará diretamente vincula
 | ----- | ------ | ---------- | ----- |
 | [#14 Corrigir erros em development-setup.sh](https://github.com/analizo-mes/analizo/issues/14) | Anexada na branch `issue_15...` | Tal correção foi feita como pré-requisito para a construção do docker (e da integração contínua) | Jonathan e Luan |
 | [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Aguardando MR no Upstream | Foi desenvolvido um `Dockerfile` com o `Debian Stretch` que constrói um contêiner com o ambiente de desenvolvimento do Analizo | Jonathan e Luan |
-| [#17 Implementar Integração Contínua](https://github.com/analizo-mes/analizo/issues/17) | Andamento | A integração contínua foi implementada através do Travis CI e com a utilização do Docker criado na issue [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Igor e Izabela |
+| [#17 Implementar Integração Contínua](https://github.com/analizo-mes/analizo/issues/17) | Entrou no upstream | A integração contínua foi implementada através do Travis CI e com a utilização do Docker criado na issue [#15 Gerar docker para o projeto](https://github.com/analizo-mes/analizo/issues/15) | Igor e Izabela |
 | [#18 Gerar Output em Json para o Metrics-Batch](https://github.com/analizo-mes/analizo/issues/18) | Andamento | Foi investigado uma maneira de implementar a saída em JSON para o comando batch do Analizo | Bruno e João Paulo |
 
 ## Sprint 4
