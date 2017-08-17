@@ -13,6 +13,7 @@ idéias...
 
 ## Doxyarse/Doxygen
 
+* Entrar em contato com o mantenedor do Doxygen para que os MRs sejam aceitos o quanto antes. 
 * Adicionar testes automatizados
 * Extrair o Doxyparse para fora do Doxygen (será possível apenas se o Doxygen tiver uma API pública)
 * Adicionar suporte a analisar código python
