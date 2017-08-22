@@ -1,7 +1,21 @@
 ## Analizo
 Repositório da disciplina Manutenção e Evolução de Software
 
-#### Equipe
+#### Equipe 2017/2
+
+| Nome | Matrícula |
+| ------ | ------- |  
+| Marcelo Ferreira | 14/0056688 |
+| Matheus Miranda | 14/0056793 |
+| Marlon Mendes | 14/0063919 |
+| Vinícius Pinheiro | 14/0066543 |
+| Sabrina de Souza | 14/0051155 |
+| João Busche | 14/0023348 |
+| Kleber Brito | 11/0014863 |
+| Leonardo Oliveira | 14/0025171 |
+
+
+#### Equipe 2017/1
 
 | Nome | Matrícula |
 | ------ | ------- |  
