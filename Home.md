@@ -9,7 +9,7 @@ Repositório da disciplina Manutenção e Evolução de Software
 | Matheus Miranda | 14/0056793 |
 | Marlon Mendes | 14/0063919 |
 | Vinícius Pinheiro | 14/0066543 |
-| Sabrina de Souza | 14/0051155 |
+| Sabryna de Sousa | 14/0051155 |
 | João Busche | 14/0023348 |
 | Kleber Brito | 11/0014863 |
 | Leonardo Oliveira | 14/0025171 |
