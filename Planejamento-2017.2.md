@@ -1,3 +1,16 @@
+## Objetivos estratégicos
+  #### Integrar todo o código do DoxyParse ao Doxygen, para que o DoxyParse não precise mais ser utilizado
+  #### Aumentar o número de linguagens às quais o Analizo consegue analisar.
+
+## Objetivos táticos
+  #### Retirar código Ruby do Analizo Metrics
+  #### Aumentar cobertura de testes do Analizo Metrics
+  #### Finalizar suporte do Analizo à C#
+  #### Aumentar cobertura de testes do Analizo Metrics
+  #### Remover API's gráficas do Analizo Metrics
+## Objetivos Operacionais
+  
+
 idéias...
 
 ## Analizo
