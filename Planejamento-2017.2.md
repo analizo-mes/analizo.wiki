@@ -14,7 +14,7 @@
 - [ ] Substituir task de versionamento do Rakefile por Dist:zilla [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
 - [ ] Substituir task de meta dados do Rakefile por Dist:zilla [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
 - [ ] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
-- [ ] Atualizar Analizo-Mes:devel com Analizo:master [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
+- [x] Atualizar Analizo-Mes:devel com Analizo:master [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
 - [ ] Clean Code @ Doxyparse [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
 - [ ] Clean Code @ Analizo [Issue 19](https://github.com/analizo-mes/analizo/issues/19)
 - [ ] Gerar Output Json em Batch [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
