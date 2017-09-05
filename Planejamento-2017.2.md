@@ -9,7 +9,6 @@
   * Finalizar suporte do Analizo à C# - [Milestone 5](https://github.com/analizo-mes/analizo/milestone/5)
 ## Objetivos Operacionais
   
-## Ideias de melhorias:
 - [ ] Inserir flag para controle de exibição de métricas [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 - [ ] Adicionar comentários de documentação ao doxyparse [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
 - [ ] Substituir task de versionamento do Rakefile por Dist:zilla [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
@@ -21,6 +20,8 @@
 - [ ] Gerar Output Json em Batch [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
 - [ ] Empacotar para Distribuição [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
 - [ ] Suporte a análise de código Python [Issue 4](https://github.com/analizo-mes/analizo/issues/4)
+
+## Ideias de melhorias:
 
 #### Analizo
 
