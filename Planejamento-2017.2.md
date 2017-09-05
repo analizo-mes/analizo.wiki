@@ -20,6 +20,8 @@
 - [ ] Gerar Output Json em Batch [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
 - [ ] Empacotar para Distribuição [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
 - [ ] Suporte a análise de código Python [Issue 4](https://github.com/analizo-mes/analizo/issues/4)
+- [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
+- [ ] Adicionar comentários de documentação ao doxyparse [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)
 
 ## Ideias de melhorias:
 
