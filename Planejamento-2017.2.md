@@ -9,19 +9,19 @@
   * Finalizar suporte do Analizo à C# - [Milestone 5](https://github.com/analizo-mes/analizo/milestone/5)
 ## Objetivos Operacionais
   
-- [ ] Inserir flag para controle de exibição de métricas [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
-- [ ] Adicionar comentários de documentação ao doxyparse [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
-- [ ] Substituir task de versionamento do Rakefile por Dist:zilla [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
-- [ ] Substituir task de meta dados do Rakefile por Dist:zilla [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
-- [ ] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
-- [x] Atualizar Analizo-Mes:devel com Analizo:master [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
-- [ ] Clean Code @ Doxyparse [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
-- [ ] Clean Code @ Analizo [Issue 19](https://github.com/analizo-mes/analizo/issues/19)
-- [ ] Gerar Output Json em Batch [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
-- [ ] Empacotar para Distribuição [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
-- [ ] Suporte a análise de código Python [Issue 4](https://github.com/analizo-mes/analizo/issues/4)
-- [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
-- [ ] Adicionar comentários de documentação ao doxyparse [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)
+- [ ] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
+- [ ] Adicionar comentários de documentação ao doxyparse - [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
+- [ ] Substituir task de versionamento do Rakefile por Dist:zilla -  [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
+- [ ] Substituir task de meta dados do Rakefile por Dist:zilla - [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
+- [ ] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen - [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
+- [x] Atualizar Analizo-Mes:devel com Analizo:master - [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
+- [ ] Clean Code @ Doxyparse - [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
+- [ ] Clean Code @ Analizo - [Issue 19](https://github.com/analizo-mes/analizo/issues/19)
+- [ ] Gerar Output Json em Batch - [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
+- [ ] Empacotar para Distribuição - [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
+- [ ] Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)
+- [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse - [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
+- [ ] Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)
 
 ## Ideias de melhorias:
 
