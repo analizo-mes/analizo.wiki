@@ -7,9 +7,16 @@
   * Integrar código do DoxyParse ao Doxygen - [Milestone 3](https://github.com/analizo-mes/analizo/milestone/3)
   * Remover API's gráficas do Analizo Metrics - [Milestone 4](https://github.com/analizo-mes/analizo/milestone/4)
   * Finalizar suporte do Analizo à C# - [Milestone 5](https://github.com/analizo-mes/analizo/milestone/5)
+  * Suporte a análise perl - [Milestone 7](https://github.com/analizo-mes/analizo/milestone/7)
+  * Melhorar suporte a flags- [Milestone 8](https://github.com/analizo-mes/analizo/milestone/8)
+
 ## Objetivos Operacionais
-  
-- [ ] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
+
+- [ ] Implementar analisador sintático no doxygen - [Issue 32 - Doxyparser](https://github.com/analizo-mes/analizo/issues/32)
+- [ ] Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)
+- [ ] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
+- [x] Adicionar possibilidade de uso de múltiplas flags  [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
+- [x] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 - [ ] Adicionar comentários de documentação ao doxyparse - [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
 - [ ] Substituir task de versionamento do Rakefile por Dist:zilla -  [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
 - [ ] Substituir task de meta dados do Rakefile por Dist:zilla - [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
@@ -22,6 +29,7 @@
 - [ ] Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)
 - [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse - [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
 - [ ] Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)
+
 
 ## Ideias de melhorias:
 
