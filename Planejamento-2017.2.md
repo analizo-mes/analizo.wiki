@@ -1,3 +1,12 @@
+* MES - Planejamento
+  * [Objetivos estratégicos](#objetivos-estratégicos)                             
+  * [Objetivos táticos](#objetivos-táticos)                                       
+  * [Objetivos Operacionais](#objetivos-operacionais)                             
+* Brainstorm
+  * [Ideias de melhorias:](#ideias-de-melhorias:)                                 
+    * [Analizo](#analizo)                                                                                                                                
+    * [DoxyParse/Doxygen](#doxyparse/doxygen)   
+# MES - Planejamento
 ## Objetivos estratégicos
   * Integrar todo o código do DoxyParse ao Doxygen, para que o DoxyParse não precise mais ser utilizado
   * Aumentar o número de linguagens às quais o Analizo consegue analisar. Dentre essas linguagens, estando o Perl, para que o Analizo possa realizar análise do seu próprio código
@@ -33,6 +42,8 @@
 - [ ] Remover código YAML enhancement - [Issue 36 - DoxyParse](https://github.com/analizo-mes/analizo/issues/36)                                                       
 - [ ] Análise de projetos grandes bug - [Issue 35 - DoxyParse](https://github.com/analizo-mes/analizo/issues/35) 
 - [x] Criar testes de aceitação para a flag -a/--all - [Issue 34](https://github.com/analizo-mes/analizo/issues/34) 
+
+# Brainstorm
 
 ## Ideias de melhorias:
 
