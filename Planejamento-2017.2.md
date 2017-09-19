@@ -1,35 +1,38 @@
 ## Objetivos estratégicos
   * Integrar todo o código do DoxyParse ao Doxygen, para que o DoxyParse não precise mais ser utilizado
   * Aumentar o número de linguagens às quais o Analizo consegue analisar. Dentre essas linguagens, estando o Perl, para que o Analizo possa realizar análise do seu próprio código
+  * Melhorias no analizo ( a ferramenta atende a uma necessidade ).
 ## Objetivos táticos
   * Retirar código Ruby do Analizo Metrics - [Milestone 1](https://github.com/analizo-mes/analizo/milestone/1)
   * Aumentar cobertura de testes do Analizo Metrics - [Milestone 2](https://github.com/analizo-mes/analizo/milestone/2)
   * Integrar código do DoxyParse ao Doxygen - [Milestone 3](https://github.com/analizo-mes/analizo/milestone/3)
   * Remover API's gráficas do Analizo Metrics - [Milestone 4](https://github.com/analizo-mes/analizo/milestone/4)
   * Finalizar suporte do Analizo à C# - [Milestone 5](https://github.com/analizo-mes/analizo/milestone/5)
-  * Suporte a análise perl - [Milestone 7](https://github.com/analizo-mes/analizo/milestone/7)
+  * Melhorias doxyparser - [Milestone 7](https://github.com/analizo-mes/analizo/milestone/7)
   * Melhorar suporte a flags - [Milestone 8](https://github.com/analizo-mes/analizo/milestone/8)
 
 ## Objetivos Operacionais
 
-- [ ] Implementar analisador sintático no doxygen - [Issue 32 - Doxyparser](https://github.com/analizo-mes/analizo/issues/32)
-- [ ] Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)
+- ~Implementar analisador sintático no doxygen - [Issue 32 - Doxyparser](https://github.com/analizo-mes/analizo/issues/32)~
+- ~Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)~
 - [ ] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
 - [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
 - [x] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 - [ ] Adicionar comentários de documentação ao doxyparse - [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
-- [ ] Substituir task de versionamento do Rakefile por Dist:zilla - [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
-- [ ] Substituir task de meta dados do Rakefile por Dist:zilla - [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
-- [ ] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen - [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
+- [x] Substituir task de versionamento do Rakefile por Dist:zilla - [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
+- [x] Substituir task de meta dados do Rakefile por Dist:zilla - [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
+- [x] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen - [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
 - [x] Atualizar Analizo-Mes:devel com Analizo:master - [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
-- [ ] Clean Code @ Doxyparse - [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
+- [x] Clean Code @ Doxyparse - [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
 - [ ] Clean Code @ Analizo - [Issue 19](https://github.com/analizo-mes/analizo/issues/19)
 - [ ] Gerar Output Json em Batch - [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
 - [ ] Empacotar para Distribuição - [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
-- [ ] Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)
+- ~Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)~
 - [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse - [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
-- [ ] Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)
-
+- ~Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)~
+- [ ] Remover código YAML enhancement - [Issue 36 - DoxyParse](https://github.com/analizo-mes/analizo/issues/36)                                                       
+- [ ] Análise de projetos grandes bug - [Issue 35 - DoxyParse](https://github.com/analizo-mes/analizo/issues/35) 
+- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34](https://github.com/analizo-mes/analizo/issues/34) 
 
 ## Ideias de melhorias:
 
