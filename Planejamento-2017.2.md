@@ -1,7 +1,8 @@
 * MES - Planejamento
   * [Objetivos estratégicos](#objetivos-estratégicos)                             
   * [Objetivos táticos](#objetivos-táticos)                                       
-  * [Objetivos Operacionais](#objetivos-operacionais)                             
+  * [Objetivos Operacionais](#objetivos-operacionais)
+  * [Organização da equipe](#organização-da-equipe)
 * Brainstorm
   * [Ideias de melhorias:](#ideias-de-melhorias:)                                 
     * [Analizo](#analizo)                                                                                                                                
@@ -42,6 +43,15 @@
 - [ ] Remover código YAML enhancement - [Issue 36 - DoxyParse](https://github.com/analizo-mes/analizo/issues/36)                                                       
 - [ ] Análise de projetos grandes bug - [Issue 35 - DoxyParse](https://github.com/analizo-mes/analizo/issues/35) 
 - [x] Criar testes de aceitação para a flag -a/--all - [Issue 34](https://github.com/analizo-mes/analizo/issues/34) 
+
+### Organização da equipe
+* _Stand up_ ao final do dia de trabalho (18:30+)
+  * Problemas enfrentados;
+  * Soluções encontradas;
+* Issues em duplas feitas em sala;
+* Issues individuais em sala e em casa;
+* Estudo de soluções e problemas em casa;
+* Comunicação de comunicação: Telegram;
 
 # Brainstorm
 
