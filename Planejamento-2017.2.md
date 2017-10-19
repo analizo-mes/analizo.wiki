@@ -23,9 +23,16 @@
 
 ## Objetivos Operacionais
 
-- Gerar Output Json em Batch - [Issue 18 - Analizo](https://github.com/analizo-mes/analizo/issues/18)
-- Remover código YAML - [Issue 36 - Doxyparser ](https://github.com/analizo-mes/analizo/issues/36)
-- Análise de projetos grandes - [Issue 35 - Doxyparser](https://github.com/analizo-mes/analizo/issues/35)
+- [ ] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45 - Analizo](https://github.com/analizo-mes/analizo/issues/45)
+- [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
+- [ ] Criar arquivo de configuração para a saída default do cálculo de métrica - [Issue 42 - Analizo](https://github.com/analizo-mes/analizo/issues/42)
+- [ ] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41 - Analizo](https://github.com/analizo-mes/analizo/issues/41)
+- [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
+- [x] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
+- [ ] Remover código YAML - [Issue 36 - Doxyparser ](https://github.com/analizo-mes/analizo/issues/36)
+- [ ] Análise de projetos grandes - [Issue 35 - Doxyparser](https://github.com/analizo-mes/analizo/issues/35)
+- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Doxyparser](https://github.com/analizo-mes/analizo/issues/34)
+- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Doxyparser](https://github.com/analizo-mes/analizo/issues/33)
 - ~Implementar analisador sintático no doxygen - [Issue 32 - Doxyparser](https://github.com/analizo-mes/analizo/issues/32)~
 - ~Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)~
 - [ ] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
