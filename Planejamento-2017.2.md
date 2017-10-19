@@ -1,12 +1,14 @@
-* MES - Planejamento
+* [MES - Planejamento](#mes---planejamento)
   * [Objetivos estratégicos](#objetivos-estratégicos)                             
   * [Objetivos táticos](#objetivos-táticos)                                       
   * [Objetivos Operacionais](#objetivos-operacionais)
   * [Organização da equipe](#organização-da-equipe)
-* Brainstorm
-  * [Ideias de melhorias:](#ideias-de-melhorias:)                                 
+* [Contribuições aceitas](#contribuições-aceitas)
+* [Brainstorm](#brainstorm)
+  * [Ideias de melhorias:](#ideias-de-melhorias)                                 
     * [Analizo](#analizo)                                                                                                                                
-    * [DoxyParse/Doxygen](#doxyparse/doxygen)   
+    * [DoxyParse/Doxygen](#doxyparse/doxygen)
+   
 # MES - Planejamento
 ## Objetivos estratégicos
   * Integrar todo o código do DoxyParse ao Doxygen, para que o DoxyParse não precise mais ser utilizado
