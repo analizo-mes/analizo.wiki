@@ -24,32 +24,39 @@
 ## Objetivos Operacionais
 
 - [ ] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45 - Analizo](https://github.com/analizo-mes/analizo/issues/45)
-- [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
 - [ ] Criar arquivo de configuração para a saída default do cálculo de métrica - [Issue 42 - Analizo](https://github.com/analizo-mes/analizo/issues/42)
 - [ ] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41 - Analizo](https://github.com/analizo-mes/analizo/issues/41)
-- [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
-- [x] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
 - [ ] Remover código YAML - [Issue 36 - Doxyparser ](https://github.com/analizo-mes/analizo/issues/36)
 - [ ] Análise de projetos grandes - [Issue 35 - Doxyparser](https://github.com/analizo-mes/analizo/issues/35)
-- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Doxyparser](https://github.com/analizo-mes/analizo/issues/34)
-- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Doxyparser](https://github.com/analizo-mes/analizo/issues/33)
 - ~Implementar analisador sintático no doxygen - [Issue 32 - Doxyparser](https://github.com/analizo-mes/analizo/issues/32)~
 - ~Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)~
-- [ ] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
-- [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
-- [x] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 - [ ] Adicionar comentários de documentação ao doxyparse - [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
-- [x] Substituir task de versionamento do Rakefile por Dist:zilla - [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
-- [x] Substituir task de meta dados do Rakefile por Dist:zilla - [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
-- [x] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen - [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
-- [x] Atualizar Analizo-Mes:devel com Analizo:master - [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
-- [x] Clean Code @ Doxyparse - [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
 - [ ] Clean Code @ Analizo - [Issue 19](https://github.com/analizo-mes/analizo/issues/19)
 - [ ] Gerar Output Json em Batch - [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
 - [ ] Empacotar para Distribuição - [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
 - ~Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)~
 - [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse - [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
 - ~Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)~
+
+#### _Sprint_ 1
+
+- [x] Substituir task de versionamento do Rakefile por Dist:zilla - [Issue 25](https://github.com/analizo-mes/analizo/issues/25)
+- [x] Substituir task de meta dados do Rakefile por Dist:zilla - [Issue 24](https://github.com/analizo-mes/analizo/issues/24)
+- [x] Atualizar Analizo-mes:Doxygen:master com Analizo:Doxygen - [Issue 22](https://github.com/analizo-mes/analizo/issues/22)
+- [x] Atualizar Analizo-Mes:devel com Analizo:master - [Issue 21](https://github.com/analizo-mes/analizo/issues/21)
+- [x] Clean Code @ Doxyparse - [Issue 20](https://github.com/analizo-mes/analizo/issues/20)
+
+
+#### _Sprint_ 2
+
+- [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
+- [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
+- [x] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
+- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Doxyparser](https://github.com/analizo-mes/analizo/issues/34)
+- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Doxyparser](https://github.com/analizo-mes/analizo/issues/33)
+- [x] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
+- [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
+- [x] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 
 ### Organização da equipe
 * _Stand up_ ao final do dia de trabalho (18:30+)
