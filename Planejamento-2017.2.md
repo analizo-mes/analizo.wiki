@@ -50,9 +50,6 @@
 - ~Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)~
 - [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse - [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
 - ~Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)~
-- [ ] Remover código YAML enhancement - [Issue 36 - DoxyParse](https://github.com/analizo-mes/analizo/issues/36)                                                       
-- [ ] Análise de projetos grandes bug - [Issue 35 - DoxyParse](https://github.com/analizo-mes/analizo/issues/35) 
-- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34](https://github.com/analizo-mes/analizo/issues/34) 
 
 ### Organização da equipe
 * _Stand up_ ao final do dia de trabalho (18:30+)
