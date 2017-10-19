@@ -23,6 +23,9 @@
 
 ## Objetivos Operacionais
 
+- Gerar Output Json em Batch - [Issue 18 - Analizo](https://github.com/analizo-mes/analizo/issues/18)
+- Remover código YAML - [Issue 36 - Doxyparser ](https://github.com/analizo-mes/analizo/issues/36)
+- Análise de projetos grandes - [Issue 35 - Doxyparser](https://github.com/analizo-mes/analizo/issues/35)
 - ~Implementar analisador sintático no doxygen - [Issue 32 - Doxyparser](https://github.com/analizo-mes/analizo/issues/32)~
 - ~Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)~
 - [ ] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
