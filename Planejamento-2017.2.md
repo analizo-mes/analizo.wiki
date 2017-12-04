@@ -60,6 +60,19 @@
 - [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
 - [x] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 
+#### _Sprint_ 3
+
+#### _Sprint_ 4
+- [x] [CLEANCODE] Refatorar metodo listsymbols do doxyparseResults -[Issue 49](https://github.com/analizo-mes/analizo/issues/49)
+- [x] [CLEANCODE] Utilizar this para distinguir doxyparse e doxygen -[Issue 48](https://github.com/analizo-mes/analizo/issues/48)
+- [x] [CLEANCODE] Mellhorar nome de variáveis -[Issue 47](https://github.com/analizo-mes/analizo/issues/47)
+- [x] [CLEANCODE] Melhorar códigos de poucas linhas -[Issue 46](https://github.com/analizo-mes/analizo/issues/46)
+
+#### _Sprint_ 5
+- [ ] Adicionar padrão stretegy em DoxyparseResults - [Issue 54](https://github.com/analizo-mes/analizo/issues/54)
+- [ ] Output dictionary - [Issue 53](https://github.com/analizo-mes/analizo/issues/53)
+
+
 ### Organização da equipe
 * _Stand up_ ao final do dia de trabalho (18:30+)
   * Problemas enfrentados;
