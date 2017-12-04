@@ -62,13 +62,20 @@
 
 #### _Sprint_ 3
 
+- [x] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45](https://github.com/analizo-mes/analizo/issues/45)
+- [x] Acrescentar calculo do percentile 90 - [Issue 43](https://github.com/analizo-mes/analizo/issues/43)
+- [x] Criar arquivo de configuração para a saída default do calculo de métrica - [Issue 42](https://github.com/analizo-mes/analizo/issues/42)
+- [x] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41](https://github.com/analizo-mes/analizo/issues/41)
+
 #### _Sprint_ 4
-- [x] [CLEANCODE] Refatorar metodo listsymbols do doxyparseResults -[Issue 49](https://github.com/analizo-mes/analizo/issues/49)
-- [x] [CLEANCODE] Utilizar this para distinguir doxyparse e doxygen -[Issue 48](https://github.com/analizo-mes/analizo/issues/48)
-- [x] [CLEANCODE] Mellhorar nome de variáveis -[Issue 47](https://github.com/analizo-mes/analizo/issues/47)
-- [x] [CLEANCODE] Melhorar códigos de poucas linhas -[Issue 46](https://github.com/analizo-mes/analizo/issues/46)
+
+- [x] [CLEANCODE] Refatorar metodo listsymbols do doxyparseResults - [Issue 49](https://github.com/analizo-mes/analizo/issues/49)
+- [x] [CLEANCODE] Utilizar this para distinguir doxyparse e doxygen - [Issue 48](https://github.com/analizo-mes/analizo/issues/48)
+- [x] [CLEANCODE] Mellhorar nome de variáveis - [Issue 47](https://github.com/analizo-mes/analizo/issues/47)
+- [x] [CLEANCODE] Melhorar códigos de poucas linhas - [Issue 46](https://github.com/analizo-mes/analizo/issues/46)
 
 #### _Sprint_ 5
+
 - [ ] Adicionar padrão stretegy em DoxyparseResults - [Issue 54](https://github.com/analizo-mes/analizo/issues/54)
 - [ ] Output dictionary - [Issue 53](https://github.com/analizo-mes/analizo/issues/53)
 
