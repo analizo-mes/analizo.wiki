@@ -36,7 +36,6 @@
 
 #### _Sprint_ 2
 
-- [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
 - [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40](https://github.com/analizo-mes/analizo/issues/40)
 - [ ] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39](https://github.com/analizo-mes/analizo/issues/39)
 - [x] Criar testes de aceitação para a flag -a/--all - [Issue 34](https://github.com/analizo-mes/analizo/issues/34)
