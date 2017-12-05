@@ -15,12 +15,12 @@
   * Aumentar o número de linguagens às quais o Analizo consegue analisar. Dentre essas linguagens, estando o Perl, para que o Analizo possa realizar análise do seu próprio código
   * Melhorias no analizo ( a ferramenta atende a uma necessidade ).
 ## Objetivos táticos
-  * Retirar código Ruby do Analizo Metrics - [Milestone 1](https://github.com/analizo-mes/analizo/milestone/1)
-  * Aumentar cobertura de testes do Analizo Metrics - [Milestone 2](https://github.com/analizo-mes/analizo/milestone/2)
   * Integrar código do DoxyParse ao Doxygen - [Milestone 3](https://github.com/analizo-mes/analizo/milestone/3)
-  * Remover API's gráficas do Analizo Metrics - [Milestone 4](https://github.com/analizo-mes/analizo/milestone/4)
-  * Finalizar suporte do Analizo à C# - [Milestone 5](https://github.com/analizo-mes/analizo/milestone/5)
   * Melhorias doxyparse - [Milestone 7](https://github.com/analizo-mes/analizo/milestone/7)
+  * Aumentar cobertura de testes do Analizo Metrics - [Milestone 2](https://github.com/analizo-mes/analizo/milestone/2)
+  * Finalizar suporte do Analizo à C# - [Milestone 5](https://github.com/analizo-mes/analizo/milestone/5)
+  * Retirar código Ruby do Analizo Metrics - [Milestone 1](https://github.com/analizo-mes/analizo/milestone/1)
+  * Remover API's gráficas do Analizo Metrics - [Milestone 4](https://github.com/analizo-mes/analizo/milestone/4)
   * Melhorar suporte a flags - [Milestone 8](https://github.com/analizo-mes/analizo/milestone/8)
 
 ## _Sprints_
