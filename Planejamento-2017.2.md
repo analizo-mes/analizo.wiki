@@ -57,6 +57,7 @@
 - [x] [CLEANCODE] Utilizar this para distinguir doxyparse e doxygen - [Issue 48](https://github.com/analizo-mes/analizo/issues/48)
 - [x] [CLEANCODE] Mellhorar nome de variáveis - [Issue 47](https://github.com/analizo-mes/analizo/issues/47)
 - [x] [CLEANCODE] Melhorar códigos de poucas linhas - [Issue 46](https://github.com/analizo-mes/analizo/issues/46)
+- [x] [CLEANCODE] Refatorar código de flags do analizo
 
 #### _Sprint_ 5
 
