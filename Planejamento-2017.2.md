@@ -39,11 +39,10 @@
 - [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
 - [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
 - [ ] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
-- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Doxyparse](https://github.com/analizo-mes/analizo/issues/34)
-- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Doxyparse](https://github.com/analizo-mes/analizo/issues/33)
+- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Analizo](https://github.com/analizo-mes/analizo/issues/34)
+- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Analizo](https://github.com/analizo-mes/analizo/issues/33)
 - [x] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
 - [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
-- [x] Inserir flag para controle de exibição de métricas - [Issue 27](https://github.com/analizo-mes/analizo/issues/27)
 
 #### _Sprint_ 3
 
