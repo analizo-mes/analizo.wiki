@@ -1,7 +1,7 @@
 * [MES - Planejamento](#mes---planejamento)
   * [Objetivos estratégicos](#objetivos-estratégicos)                             
   * [Objetivos táticos](#objetivos-táticos)                                       
-  * [Objetivos Operacionais](#objetivos-operacionais)
+  * [_Sprints_](#sprints)
   * [Organização da equipe](#organização-da-equipe)
 * [Contribuições aceitas](#contribuições-aceitas)
 * [Brainstorm](#brainstorm)
@@ -23,22 +23,7 @@
   * Melhorias doxyparse - [Milestone 7](https://github.com/analizo-mes/analizo/milestone/7)
   * Melhorar suporte a flags - [Milestone 8](https://github.com/analizo-mes/analizo/milestone/8)
 
-## Objetivos Operacionais
-
-- [x] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45 - Analizo](https://github.com/analizo-mes/analizo/issues/45)
-- [x] Criar arquivo de configuração para a saída default do cálculo de métrica - [Issue 42 - Analizo](https://github.com/analizo-mes/analizo/issues/42)
-- [x] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41 - Analizo](https://github.com/analizo-mes/analizo/issues/41)
-- [x] Remover código YAML - [Issue 36 - Doxyparse ](https://github.com/analizo-mes/analizo/issues/36)
-- [ ] Análise de projetos grandes - [Issue 35 - Doxyparse](https://github.com/analizo-mes/analizo/issues/35)
-- ~Implementar analisador sintático no doxygen - [Issue 32 - Doxyparse](https://github.com/analizo-mes/analizo/issues/32)~
-- ~Implementar analizador lexicográfico no doxygen - [Issue 31 - Analizo](https://github.com/analizo-mes/analizo/issues/31)~
-- [ ] Adicionar comentários de documentação ao doxyparse - [Issue 26](https://github.com/analizo-mes/analizo/issues/26)
-- [ ] Clean Code @ Analizo - [Issue 19](https://github.com/analizo-mes/analizo/issues/19)
-- [ ] Gerar Output Json em Batch - [Issue 18](https://github.com/analizo-mes/analizo/issues/18)
-- [ ] Empacotar para Distribuição - [Issue 9](https://github.com/analizo-mes/analizo/issues/9)
-- ~Suporte a análise de código Python - [Issue 4](https://github.com/analizo-mes/analizo/issues/4)~
-- [ ] Criar Dockerfile para ambiente de desenvolvimento do DoxyParse - [Issue 2 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/2)
-- ~Adicionar comentários de documentação ao doxyparse - [Issue 1 - DoxyParse](https://github.com/analizo-mes/doxyparse/issues/1)~
+## _Sprints_
 
 #### _Sprint_ 1
 
@@ -53,7 +38,7 @@
 
 - [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
 - [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
-- [ ] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
+- [x] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
 - [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Doxyparse](https://github.com/analizo-mes/analizo/issues/34)
 - [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Doxyparse](https://github.com/analizo-mes/analizo/issues/33)
 - [x] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
