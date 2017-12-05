@@ -25,9 +25,9 @@
 
 ## Objetivos Operacionais
 
-- [ ] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45 - Analizo](https://github.com/analizo-mes/analizo/issues/45)
-- [ ] Criar arquivo de configuração para a saída default do cálculo de métrica - [Issue 42 - Analizo](https://github.com/analizo-mes/analizo/issues/42)
-- [ ] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41 - Analizo](https://github.com/analizo-mes/analizo/issues/41)
+- [x] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45 - Analizo](https://github.com/analizo-mes/analizo/issues/45)
+- [x] Criar arquivo de configuração para a saída default do cálculo de métrica - [Issue 42 - Analizo](https://github.com/analizo-mes/analizo/issues/42)
+- [x] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41 - Analizo](https://github.com/analizo-mes/analizo/issues/41)
 - [ ] Remover código YAML - [Issue 36 - Doxyparse ](https://github.com/analizo-mes/analizo/issues/36)
 - [ ] Análise de projetos grandes - [Issue 35 - Doxyparse](https://github.com/analizo-mes/analizo/issues/35)
 - ~Implementar analisador sintático no doxygen - [Issue 32 - Doxyparse](https://github.com/analizo-mes/analizo/issues/32)~
