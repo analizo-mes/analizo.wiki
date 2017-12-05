@@ -37,12 +37,12 @@
 #### _Sprint_ 2
 
 - [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
-- [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
-- [ ] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
-- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Analizo](https://github.com/analizo-mes/analizo/issues/34)
-- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Analizo](https://github.com/analizo-mes/analizo/issues/33)
-- [x] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
-- [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29 - Analizo](https://github.com/analizo-mes/analizo/issues/29)
+- [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40](https://github.com/analizo-mes/analizo/issues/40)
+- [ ] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39](https://github.com/analizo-mes/analizo/issues/39)
+- [x] Criar testes de aceitação para a flag -a/--all - [Issue 34](https://github.com/analizo-mes/analizo/issues/34)
+- [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33](https://github.com/analizo-mes/analizo/issues/33)
+- [x] Criação de código C# para teste - [Issue 30](https://github.com/analizo-mes/analizo/issues/30)
+- [x] Adicionar possibilidade de uso de múltiplas flags - [Issue 29](https://github.com/analizo-mes/analizo/issues/29)
 
 #### _Sprint_ 3
 
@@ -50,6 +50,7 @@
 - [x] Acrescentar cálculo do percentile 90 - [Issue 43](https://github.com/analizo-mes/analizo/issues/43)
 - [x] Criar arquivo de configuração para a saída default do calculo de métrica - [Issue 42](https://github.com/analizo-mes/analizo/issues/42)
 - [x] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41](https://github.com/analizo-mes/analizo/issues/41)
+- [x] Remover código YAML - [Issue 36](https://github.com/analizo-mes/analizo/issues/36)
 
 #### _Sprint_ 4
 
@@ -60,7 +61,7 @@
 
 #### _Sprint_ 5
 
-- [ ] Adicionar padrão stretegy em DoxyparseResults - [Issue 54](https://github.com/analizo-mes/analizo/issues/54)
+- [ ] Adicionar padrão strategy em DoxyparseResults - [Issue 54](https://github.com/analizo-mes/analizo/issues/54)
 - [x] Output dictionary - [Issue 53](https://github.com/analizo-mes/analizo/issues/53)
 
 
