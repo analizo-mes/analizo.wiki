@@ -38,7 +38,7 @@
 
 - [x] Acrescentar cálculo do percentile 90 - [Issue 43 - Analizo](https://github.com/analizo-mes/analizo/issues/43)
 - [x] Modificar Testes de Aceitação para Exemplos de C# - [Issue 40 - Analizo](https://github.com/analizo-mes/analizo/issues/40)
-- [x] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
+- [ ] Remover/Ajustar todos os arquivos que utilizam do comando graph - [Issue 39 - Analizo](https://github.com/analizo-mes/analizo/issues/39)
 - [x] Criar testes de aceitação para a flag -a/--all - [Issue 34 - Doxyparse](https://github.com/analizo-mes/analizo/issues/34)
 - [x] Consertar testes de aceitação após inserção de flag -a - [Issue 33 - Doxyparse](https://github.com/analizo-mes/analizo/issues/33)
 - [x] Criação de código C# para teste - [Issue 30 - Analizo](https://github.com/analizo-mes/analizo/issues/30)
@@ -47,8 +47,8 @@
 
 #### _Sprint_ 3
 
-- [x] Adicionar flags para impressão de cada estatísticas individualmente - [Issue 45](https://github.com/analizo-mes/analizo/issues/45)
-- [x] Acrescentar calculo do percentile 90 - [Issue 43](https://github.com/analizo-mes/analizo/issues/43)
+- [x] Adicionar flags para impressão de cada estatística individualmente - [Issue 45](https://github.com/analizo-mes/analizo/issues/45)
+- [x] Acrescentar cálculo do percentile 90 - [Issue 43](https://github.com/analizo-mes/analizo/issues/43)
 - [x] Criar arquivo de configuração para a saída default do calculo de métrica - [Issue 42](https://github.com/analizo-mes/analizo/issues/42)
 - [x] Substituir a média de cada métrica para uma estatística mais significativa de cada métrica - [Issue 41](https://github.com/analizo-mes/analizo/issues/41)
 
@@ -62,7 +62,7 @@
 #### _Sprint_ 5
 
 - [ ] Adicionar padrão stretegy em DoxyparseResults - [Issue 54](https://github.com/analizo-mes/analizo/issues/54)
-- [ ] Output dictionary - [Issue 53](https://github.com/analizo-mes/analizo/issues/53)
+- [x] Output dictionary - [Issue 53](https://github.com/analizo-mes/analizo/issues/53)
 
 
 ### Organização da equipe
@@ -72,7 +72,7 @@
 * Issues em duplas feitas em sala;
 * Issues individuais em sala e em casa;
 * Estudo de soluções e problemas em casa;
-* Comunicação de comunicação: Telegram;
+* Estratégia de comunicação: Telegram;
 
 # Contribuições aceitas
 
